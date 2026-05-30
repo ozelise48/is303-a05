@@ -1,0 +1,17 @@
+Class: Event
+Responsibilities                    Collaborators
+___________________________________|___________
+knows its event name, time, date.  |
+can display itself as a string.    |
+can provide its date and time.     |
+
+
+Class: Calendar
+Responsibilities.                   Collaborators
+___________________________________|___________
+stores a collection of events.     |
+knows events by date               | event
+can check for event conflicts.     | event 
+can find next upcoming event.      | event
+can display all events.            | event
+an add an event to calendar.       | event
